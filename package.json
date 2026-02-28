@@ -17,7 +17,7 @@
     "lucide-react": "^0.475.0",
     "matter-js": "^0.20.0",
     "motion": "^12.4.10",
-    "next": "15.1.6",
+    "next": "15.1.11",
     "poly-decomp": "^0.3.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
